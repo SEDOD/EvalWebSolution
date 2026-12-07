@@ -5,7 +5,7 @@ window.EW_CONFIG = {
  
    EMAILJS_PUBLIC_KEY: "cRAUomrpol8KxU-Ip",   
    EMAILJS_SERVICE_ID: "service_fxegm9i",  
-   EMAILJS_TEMPLATE_ID: "template_fh6h41c",  
+   EMAILJS_TEMPLATE_ID: "template_fh6h41c", 
 
   /* Lien de l'enregistrement du webinaire de M. Elmi (Réalisations).*/
     
